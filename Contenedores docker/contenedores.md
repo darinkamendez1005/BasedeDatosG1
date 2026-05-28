@@ -52,6 +52,12 @@ docker run -d --name Server-SqlG1 \
 -e "MSSQL_SA_PASSWORD=SqlSrv_2026_Strong!" \
 mcr.microsoft.com/mssql/server:2022-latest
 
+
+docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=P@ssw0rd" \
+   -u 0 \
+   -p 1450:1433 --name SQLServerG1 \
+   -d -v v-sqlserverg1:/var/opt/mssql/data \
+   d01cc
 ```
 
 ## Contenedor de MariaDB sin volumen 
