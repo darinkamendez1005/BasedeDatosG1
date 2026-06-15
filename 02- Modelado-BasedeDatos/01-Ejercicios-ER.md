@@ -1,0 +1,122 @@
+# Ejercicios modelo E-R
+---
+
+## Ejercicio 1: 
+
+> En un hospital se registra informacion de sus pacientes, de cada paciente se desea almacenar:
+
+- Algo que lo identifique
+- Nombre
+- Fecha de nacimiento
+
+> De un expediente medico se almacena:
+
+- Numero de expediente
+- Fecha de apertura
+- Tipo de sangre 
+
+> Reglas de negocio:
+
+1. Cada paciente debe tener exactamente un expediente medico
+2. Cada expediente medico debe tener exactamente un paciente
+3. No puede existir ningun paciente sin expediente medico
+4. No puede existir nungun expediente medico sin paciente 
+
+> Resultado Modelo E-R
+
+![Hospital](../)
+---
+
+## Ejercicio 2:
+
+> Una universidad administra profesores y cursos, de cada profesor se almacena:
+
+- Clave Profesor
+- Nombre
+- Especialidad
+
+> De cada curso se almacena:
+
+- Identificacion del curso
+- Nombre del curso
+- Creditos
+
+> Reglas del negocio:
+
+1. Un profesor puede impartir varios cursos 
+2. Un curso solamente puede ser impartido por un profesor 
+3. Puede existir un profesor que actualmente no imparte cursos 
+4. Todo curso debe de ser asignado a un profesor 
+
+Se debe realizar lo siguiente:
+
+    - Entidades
+    - Identificar la relacion **IMPARTE**
+    - Determinar la cardinalidad
+    - Determinar la participacion
+
+![Hospital](../Img/E-R/Ejercicio2.drawio.png)
+---
+
+## Ejercicio 3:
+
+> Una escuela administra alumnos y materias, de cada alkumno se almacena:
+
+- Matricula
+- Nombre
+- Semestre
+
+> De cada materia se almacena:
+
+- CLave 
+- Nombre 
+- Creditos
+
+> Reglas del negocio:
+
+1. Un alumno puede inscribirse en varias materias
+2. Una materia puede tener muchos alumnos inscritos 
+3. Puede existir una materia sin alumnos inscritos
+4. Todo alumno debe estar inscrito en almenos una materia 
+
+> De cada inscripcion se debe almacenar:
+
+- Fecha de Incripcion
+- Calificacion Final 
+
+![Hospital](../Img/E-R/Ejercicio3.drawio.png)
+---
+
+## Ejercicio 3:
+
+> Una empresa se encarga de realizar venta de productos, de cada cliente se almacena:
+
+- Numero de cliente que lo identifique  
+- Nombre de cliente el cual es una persona moral
+- RFC
+
+> La empresa almacena productos de los cuales registra:
+
+- Numero de producto
+- Nombre
+- Precio
+
+> La empresa realiza pedidos en los cuales se almacena:
+
+- Numero de pedido
+- 
+
+
+> Al realizar los pedidos deben registrar la cantidad de productos pedidos y su precio 
+
+> Reglas del negocio:
+
+1. Un cliente puede realizar muchos pedidos 
+2. Cada pedido pertenece a un solo cliente
+3. Un pedido puede contener varios productos
+4. Un producto puede aparecer en muchos pedidos
+5. Un pedido debe contener al menos un producto
+6. Un producto puede no haber sido vendido 
+7. El detalle del pedido no existe sin pedido
+8. El detalle del pedido no existe sin producto
+9. El detalle almacena cantidad y precio de venta
