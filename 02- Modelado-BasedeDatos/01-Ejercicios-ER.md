@@ -87,7 +87,7 @@ Se debe realizar lo siguiente:
 ![Hospital](../Img/E-R/Ejercicio3.drawio.png)
 ---
 
-## Ejercicio 3:
+## Ejercicio 4:
 
 > Una empresa se encarga de realizar venta de productos, de cada cliente se almacena:
 
@@ -120,3 +120,4 @@ Se debe realizar lo siguiente:
 7. El detalle del pedido no existe sin pedido
 8. El detalle del pedido no existe sin producto
 9. El detalle almacena cantidad y precio de venta
+
