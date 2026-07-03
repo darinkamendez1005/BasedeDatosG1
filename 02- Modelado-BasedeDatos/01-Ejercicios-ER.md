@@ -22,9 +22,10 @@
 3. No puede existir ningun paciente sin expediente medico
 4. No puede existir nungun expediente medico sin paciente 
 
+
 > Resultado Modelo E-R
 
-![Hospital](../)
+![Hospital](../Img/E-R/Ejercicio1.png)
 ---
 
 ## Ejercicio 2:
@@ -55,7 +56,9 @@ Se debe realizar lo siguiente:
     - Determinar la cardinalidad
     - Determinar la participacion
 
-![Hospital](../Img/E-R/Ejercicio2.drawio.png)
+> Resultado Modelo E-R
+
+![Universidad](../Img/E-R/Ejercicio2.png)
 ---
 
 ## Ejercicio 3:
@@ -84,7 +87,9 @@ Se debe realizar lo siguiente:
 - Fecha de Incripcion
 - Calificacion Final 
 
-![Hospital](../Img/E-R/Ejercicio3.drawio.png)
+> Resultado Modelo E-R
+
+![Escuela](../Img/E-R/Ejercicio3.png)
 ---
 
 ## Ejercicio 4:
@@ -104,7 +109,7 @@ Se debe realizar lo siguiente:
 > La empresa realiza pedidos en los cuales se almacena:
 
 - Numero de pedido
-- 
+- Fecha
 
 
 > Al realizar los pedidos deben registrar la cantidad de productos pedidos y su precio 
@@ -121,3 +126,9 @@ Se debe realizar lo siguiente:
 8. El detalle del pedido no existe sin producto
 9. El detalle almacena cantidad y precio de venta
 
+> Resultado Modelo E-R
+
+![Empresa](../Img/E-R/Ejercicio4.png)
+---
+
+## Ejercicio 5:
