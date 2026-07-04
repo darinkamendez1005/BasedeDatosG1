@@ -67,7 +67,7 @@ Almacena las carreras ofertadas por la universidad
 
 
 
-6. Matriz de claves foraneas (aqui ya no anote, pero pon lo correspondiente con el mismo formato)
+6. Matriz de claves foraneas
 
 
 
