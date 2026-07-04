@@ -131,4 +131,41 @@ Se debe realizar lo siguiente:
 ![Empresa](../Img/E-R/Ejercicio4.png)
 ---
 
+
 ## Ejercicio 5:
+
+> La empresa está organizada en departamentos. Cada departamento tiene:
+- un nombre único
+- un número único 
+- un empleado en particular que gestiona el departamento. 
+
+> Llevamos un registro de la fecha en la que ese empleado comenzó a dirigir el departamento. 
+
+> Un departamento controla una serie de proyectos, cada uno de los cuales tiene:
+- un nombre único
+- un número único
+- una única ubicación.
+
+> Almacenamos de cada empleado:
+- el nombre 
+- número de Seguro Social
+- dirección
+- salario
+- sexo (género)
+- fecha de nacimiento
+
+> Llevamos un registro de la cantidad actual de horas por semana que un empleado trabaja en cada proyecto. También realizamos el seguimiento del supervisor directo de cada empleado (quien es otro empleado).
+
+> Deseamos llevar un registro de los dependientes de cada empleado para fines de seguros. Mantenemos:
+- el nombre de pila
+- sexo
+- fecha de nacimiento 
+- parentesco con el empleado de cada dependiente
+
+> Reglas del negocio:
+
+1. Un departamento puede tener varias ubicaciones.
+2. Un empleado está asignado a un departamento, pero puede trabajar en varios proyectos, los cuales no necesariamente están controlados por el mismo departamento. 
+
+![Empresa](../Img/E-R/Ejercicio5.png)
+---

@@ -60,14 +60,14 @@ Almacena las carreras ofertadas por la universidad
 
 |    Relación    |    Cardinalidad    |    Descripcion    |
 | -------------- | ------------------ | ----------------- |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+|  Carrera -> alumno | 1:N | Una carrera tiene muchos alumnos |
+| Carrera -> materia | 1:N |Una carrera tiene muchos materias |
+| profesor -> grupo | 1:N | Un profesor puede impartir varios grupos |
+| materia -> grupo  | 1:N |Una materia puede abrirse en varios grupos |
 
 
 
-6. 
+6. Matriz de claves foraneas (aqui ya no anote, pero pon lo correspondiente con el mismo formato)
 
 
 
