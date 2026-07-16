@@ -495,4 +495,10 @@ WHERE proveedor_id = 3;
 --TODO:  Realizar ejercicio completo de costrucción de un diagrama relacional aplicando las restricciones
 -- y se continua con ALTER y DROP
 
--- Alter
+-- Alter Table: 
+Permite modificar una tabla existente
+
+- Agregarcolumnas
+- Eliminar columnas
+- Agregar restricciones
+- Eliminar restricciones
