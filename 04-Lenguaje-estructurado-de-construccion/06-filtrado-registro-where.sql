@@ -1,4 +1,4 @@
-/*================================================================================================
+/*===========================================================================================
 
 DQL (Data Query Languaje) en SQLSERVER
 
@@ -24,9 +24,9 @@ DISTINCT
 ORDER BY
 TOP
 
-=================================================================================================
+=============================================================================================
 
-/*===============================================================================================
+/*===========================================================================================
 Sintaxis 
 
 
@@ -51,18 +51,78 @@ WHERE precio = 200
 
 
 -- Seleccionar el cliente cuyo identificador es 25
-SELECT 
-	c.id_cliente,
-	CONCAT (c.nombre, '', c.apellido_paterno, '', c.apellido_materno) AS nombre_completo,
-	c.correo
-FROM clientes AS c
-WHERE c.id_cliente = 25
 
---Seleccionar los datos de los productos donde el precio sea superior a $490
+SELECT
+	c.id_cliente AS [ID],
+	c.nombre AS [Nombre],
+	c.apellido_paterno AS [Apellido paterno],
+	c.apellido_materno AS [Apellido materno],
+	c.fecha_nacimiento AS [Fecha de nacimiento],
+	c.id_ciudad AS [Ciudad],
+	c.sexo AS [Sexo],
+	c.telefono AS [Teléfono],
+	c.correo AS [Correo]
+FROM clientes AS c
+WHERE id_cliente = 25;
+
+SELECT
+	c.id_cliente,
+	CONCAT(c.nombre, '',
+	c.apellido_paterno, '',
+	c.apellido_materno, '') AS [ClienteInfo]
+FROM clientes AS c
+WHERE c.id_cliente = 25;
+
+--Comparación de cadenas de texto
+--Los valores de texto debe escribirse entre comillas simples
+--Seleccionar las catégorías donde el nombre sea Cómputo
+SELECT 
+	c.nombre AS [Categoría]
+	
+FROM categorias AS c
+WHERE c.nombre = 'Cómputo';
+
+--Seleccionar los datos del cliente con nombre Cliente1
+SELECT 
+	c.nombre AS [Numero de cliente]
+FROM clientes AS c
+WHERE c.nombre = 'Cliente1';
+
+--Seleccionar los datos del empleado que no pertenezcan al departamento 1
+SELECT 
+	d.nombre
+FROM departamentos AS d
+WHERE d.nombre <> 'departamento 1';
+
+--Seleccionar los datos de los productos donse el precio sea superior a $490
+SELECT
+	p.precio AS [Precio]
+FROM productos AS p
+WHERE p.precio > 490.0;
+
 --Seleccionar los datos de los productos con existencia critica inferior a 10 unidades
+
+SELECT
+	p.existencia AS [Existencia]
+FROM productos AS p
+WHERE p.existencia <= 10;
+
 --Seleccionar los datos de los empleados donde su salario sea de $30,000 en adelante
--- seleccionar los datos de los productos donde el precio sea 
+
+SELECT 
+	e.salario AS [Salario]
+FROM empleados AS e
+WHERE e.salario < 30000;
+
+-- seleccionar los datos de los productos donde el precio sea de $10 o menos
+SELECT
+	p.precio AS [Precio]
+FROM productos AS p
+WHERE p.precio <= 10;
+
 -- Comparacion de fechas(las fechas deben de escribirse entre comillas simples, se recomienda el formato aaaa/mm/dd)
+
+
 -- Seleccionar los datos de las ventas realizadas el 24 de Diciembre de 2025
 SELECT
 	v.id_venta,
@@ -145,6 +205,23 @@ SELECT TOP (10) = PERCENT = muestra el porcentaje
 	dv.descuento
 FROM detalle_ventas AS dv
 
+-- Seleccionar las fechas anteriores al 1 de febrero del 2025
+SELECT
+	v.id_venta,
+	v.fecha,
+	YEAR(v.fecha) AS [AÑO],
+	MONTH(v.fecha) AS [MES],
+	DAY(v.fecha) AS [DÍA],
+	FORMAT (v.fecha, 'MMMM') AS [MES EN INGLÉS],
+	UPPER (FORMAT (v.fecha, 'MMMM', 'es-ES')) AS [MES EN ESPAÑOL],
+	FORMAT(v.fecha, 'MMMM') AS [MES ABREVIADO],
+	FORMAT(v.fecha, 'MMM', 'es-ES') AS [MES ABREVIADO],
+	FORMAT (v.fecha, 'dddd') AS [DÍA EN INLÉS],
+	FORMAT (v.fecha, 'dddd', 'es-ES') AS [DÍA EN INGLÉS],
+	v.id_cliente,
+	v.id_empleado
+FROM ventas AS v
+WHERE fecha < '2025-02-01';
 
 -- Seleccionar los datos de los productos mostraando el codigo y el valor del inventario donde el valor 
 -- del inventario debe ser mayor a 50,000
